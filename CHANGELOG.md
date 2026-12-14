@@ -1,5 +1,15 @@
 # Change Log
 
+## 4.1.9
+
+### Patch Changes
+
+🐛 Update framesql to fix a panic in `min()`/`max()` when a field has no numeric values (now returns null)
+
+🐛 Security: apply the Allowed hosts and Base URL checks to every redirect.
+
+**Compatibility:** A redirect to a host that isn't in Allowed hosts, or to a different scheme, host, or port than the Base URL, now fails instead of being followed.
+
 ## 4.1.8
 
 ### Patch Changes
